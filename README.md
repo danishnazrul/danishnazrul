@@ -66,7 +66,7 @@ I'm **Danish Nazrul**, a Computer Science undergraduate at **Universiti Teknolog
 |---------|-------------|------|
 | [**PC Assembly**](PC-Assembly.md) | `Hands-on class practice disassembling and assembling a PC (TIS course)` | `PC Hardware` |
 | [**Industry Talk: MyREDS**](Industry%20Talk.md) | `Reflection on a talk by Dr. Hafis Izran (TIS Assignment 2, Group 1)` | `Industry Insight` |
-| [**NALI 2026**](NALI%202026.md) | `My visit to NALI 2026, where I interviewed Mrs. Nurul about Smart Grid, a coding-based way to teach coordinates. Includes our group's video made with an AI avatar.` | `Human-AI Synergy` |
+| [**NALI 2026**](NALI%202026.md) | `My visit to NALI 2026, where I interviewed Mrs. Nurul about Smart Grid, a coding-based way to teach coordinates. Includes our group's video made with an AI avatar. (TIS Assignment 1, Group 1)` | `Human-AI Synergy` |
 
 ---
 
