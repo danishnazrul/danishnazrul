@@ -62,13 +62,10 @@ I'm **Danish Nazrul**, a Computer Science undergraduate at **Universiti Teknolog
 
 ## 🚀 Featured Projects
 
-<!-- Replace the placeholders below with your real projects -->
-
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**Project Name 1**](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME) | `Short description of what it does` | `C++` |
-| [**Project Name 2**](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME) | `Short description of what it does` | `Python` |
-| [**Project Name 3**](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME) | `Short description of what it does` | `Tech used` |
+| [**PC Assembly**](PC-Assembly.md) | `Hands-on class practice disassembling and assembling a PC (TIS course)` | `PC Hardware` |
+| [**Industry Talk: MyREDS**](Industry%20Talk.md) | `Reflection on a talk by Dr. Hafis Izran (TIS Assignment 2, Group 1)` | `Industry Insight` |
 
 ---
 
