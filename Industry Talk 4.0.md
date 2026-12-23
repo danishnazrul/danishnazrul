@@ -10,11 +10,8 @@ Date: 9 December 2026 (Cisco Webex)
 ### 📰 Newsletter
 
 <p align="center">
-  <img src="assets/TIS_Assignment4_page1.png" width="700" alt="TIS Assignment 4 newsletter, page 1"/>
-</p>
-
-<p align="center">
-  <img src="assets/TIS_Assignment4_page2.png" width="700" alt="TIS Assignment 4 newsletter, page 2"/>
+  <img src="assets/TIS_Assignment4_page1.png" width="49%" alt="TIS Assignment 4 newsletter, page 1"/>
+  <img src="assets/TIS_Assignment4_page2.png" width="49%" alt="TIS Assignment 4 newsletter, page 2"/>
 </p>
 
 ---
