@@ -48,8 +48,7 @@ I'm **Danish Nazrul**, a Computer Science undergraduate at **Universiti Teknolog
 | Area | Skills |
 |------|--------|
 | **Programming** | C++ , Python |
-| **Networking & Security** | `ADD_YOUR_SKILLS_HERE` (e.g. tools or concepts you've covered) |
-| **Tools** | Git, GitHub, `ADD_MORE` |
+| **Tools** | Git, GitHub |
 
 ---
 
@@ -89,8 +88,6 @@ I'm **Danish Nazrul**, a Computer Science undergraduate at **Universiti Teknolog
 <!-- Only add achievements that are true. Delete any line you don't need. -->
 
 - 🎓 Completed the Physical Science Foundation Programme at UTMKL
-- 🏅 `ADD_ACHIEVEMENT` (e.g. competition, certification, dean's list)
-- 📜 `ADD_CERTIFICATION`
 
 ---
 
