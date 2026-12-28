@@ -81,10 +81,6 @@ I'm **Danish Nazrul**, a Computer Science undergraduate at **Universiti Teknolog
 <a href="https://github.com/danishnazrul?tab=followers"><img src="https://img.shields.io/github/followers/danishnazrul?style=for-the-badge&logo=github&color=0891b2" alt="Followers"/></a>
 <a href="https://github.com/danishnazrul?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20All-1e3a8a?style=for-the-badge&logo=github" alt="Repositories"/></a>
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=danishnazrul&theme=tokyonight&show_icons=true)
-
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danishnazrul&theme=tokyonight)
-
 </div>
 
 ## 🏆 Achievements
